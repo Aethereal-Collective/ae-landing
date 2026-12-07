@@ -28,6 +28,9 @@ useSeoMeta({
 });
 
 useHead({
+	meta: [
+		{ name: "jam-challenge", content: "jam-d558332474" },
+	],
 	link: [
 		{ rel: "canonical", href: pageUrl },
 		{ rel: "apple-touch-icon", href: "/logo.jpg" },
