@@ -35,7 +35,13 @@
 					Pricing ($0 Free)
 				</NuxtLink>
 				<NuxtLink to="/compare/aethereal-vs-dune-analytics" class="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white px-6 py-3 text-sm font-semibold transition-colors hover:bg-neutral-50">
-					Aethereal vs Dune, Glassnode &amp; Nansen
+					Aethereal vs Dune &amp; Glassnode
+				</NuxtLink>
+				<NuxtLink to="/compare/aethereal-vs-nansen" class="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white px-6 py-3 text-sm font-semibold transition-colors hover:bg-neutral-50">
+					Aethereal vs Nansen
+				</NuxtLink>
+				<NuxtLink to="/compare/halt-vs-pocket-universe" class="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white px-6 py-3 text-sm font-semibold transition-colors hover:bg-neutral-50">
+					Halt vs Pocket Universe
 				</NuxtLink>
 				<NuxtLink to="/guides/crypto-phishing-wallet-security" class="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white px-6 py-3 text-sm font-semibold transition-colors hover:bg-neutral-50">
 					Wallet Security Guide

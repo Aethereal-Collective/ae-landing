@@ -62,6 +62,10 @@ export default defineNuxtConfig({
 		format: ["webp", "png"],
 	},
 
+	sitemap: {
+		autoLastmod: true,
+	},
+
 	robots: {
 		groups: [
 			{

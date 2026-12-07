@@ -34,6 +34,8 @@ export default defineEventHandler(async (event) => {
 		`- [Products](${SITE}/products)`,
 		`- [Pricing ($0 Free)](${SITE}/pricing)`,
 		`- [Aethereal vs Dune Analytics, Glassnode & Nansen](${SITE}/compare/aethereal-vs-dune-analytics)`,
+		`- [Aethereal vs Nansen](${SITE}/compare/aethereal-vs-nansen)`,
+		`- [Halt vs Pocket Universe, Scam Sniffer & Rabby](${SITE}/compare/halt-vs-pocket-universe)`,
 		`- [Crypto Phishing & Wallet Security Guide](${SITE}/guides/crypto-phishing-wallet-security)`,
 		`- [Blog](${SITE}/blog)`,
 		"",
