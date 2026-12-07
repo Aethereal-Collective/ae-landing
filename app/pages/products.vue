@@ -30,7 +30,16 @@
 				</a>
 			</div>
 
-			<div class="mt-12 flex justify-center">
+			<div class="mt-12 flex flex-wrap justify-center gap-3">
+				<NuxtLink to="/pricing" class="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white px-6 py-3 text-sm font-semibold transition-colors hover:bg-neutral-50">
+					Pricing ($0 Free)
+				</NuxtLink>
+				<NuxtLink to="/compare/aethereal-vs-dune-analytics" class="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white px-6 py-3 text-sm font-semibold transition-colors hover:bg-neutral-50">
+					Aethereal vs Dune, Glassnode &amp; Nansen
+				</NuxtLink>
+				<NuxtLink to="/guides/crypto-phishing-wallet-security" class="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white px-6 py-3 text-sm font-semibold transition-colors hover:bg-neutral-50">
+					Wallet Security Guide
+				</NuxtLink>
 				<a :href="LINKS.github" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white px-6 py-3 text-sm font-semibold transition-colors hover:bg-neutral-50">
 					<Icon name="ph:github-logo" class="text-lg" aria-hidden="true" /> Follow us on GitHub
 				</a>

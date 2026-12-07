@@ -1,0 +1,50 @@
+{
+  "brand": "Aethereal",
+  "aliases": ["æthereal", "Aethereal Collective", "Aethereal Data", "Halt"],
+  "domain": "aethereal.top",
+  "sells": "open-source AI, data science, and onchain security tools (free financial/crypto/IDX datasets with CSV, Parquet & MCP at dataset.aethereal.top, and Halt crypto anti-phishing browser extension at halt.aethereal.top)",
+  "description": "Aethereal (æthereal) is an Indonesia-based technology organization founded in 2023 building practical AI, data science, blockchain, and fintech tools, including Aethereal Data (free daily stock, IDX, S&P 500, macro, and onchain crypto datasets via CSV, Parquet, and MCP) and Halt (free local-first Chrome extension that blocks crypto phishing sites and wallet drainers).",
+  "buyers": "data scientists, quantitative analysts, AI/MCP developers, and crypto/Web3 users in Indonesia and globally",
+  "market": "ID",
+  "devtool": true,
+  "docs": "https://dataset.aethereal.top",
+  "audiences": [
+    {
+      "title": "Data scientists & quant analysts",
+      "blurb": "analysts and ML engineers looking for free, clean daily stock (IDX & S&P 500), FX, macro, and crypto datasets in CSV, Parquet, or via MCP"
+    },
+    {
+      "title": "Crypto & Web3 users in Indonesia and globally",
+      "blurb": "wallet users (MetaMask, Rabby, OKX) who want free local-first protection against phishing domains and wallet drainers"
+    },
+    {
+      "title": "AI & onchain builders",
+      "blurb": "developers connecting Claude, Cursor, or Python notebooks to live financial and onchain datasets without scraping or API keys"
+    }
+  ],
+  "not_confused_with": [
+    {
+      "name": "Ethereal DEX",
+      "domain": "ethereal.trade",
+      "terms": ["perp", "perpetual", "ethena", "usde", "orderbook"]
+    },
+    {
+      "name": "Aethereal Ceramics",
+      "terms": ["ceramics", "pottery", "clay"]
+    },
+    {
+      "name": "Ethereal (Wireshark)",
+      "domain": "wireshark.org",
+      "terms": ["packet", "sniffer", "wireshark", "pcap"]
+    }
+  ],
+  "competitors": {
+    "Dune Analytics": { "domain": "dune.com", "aliases": ["Dune"] },
+    "Nansen": "nansen.ai",
+    "Glassnode": "glassnode.com",
+    "CoinGecko": "coingecko.com",
+    "Zapper": "zapper.xyz",
+    "Pocket Universe": "pocketuniverse.app",
+    "Scam Sniffer": "scamsniffer.io"
+  }
+}

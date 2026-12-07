@@ -1,0 +1,150 @@
+{
+  "domain": "aethereal.top",
+  "homepage": {
+    "status": 200,
+    "final_url": "https://aethereal.top/",
+    "raw_html_text_chars": 4501,
+    "schema_types": [
+      "Answer",
+      "DataCatalog",
+      "FAQPage",
+      "Organization",
+      "PostalAddress",
+      "Question",
+      "SoftwareApplication",
+      "WebSite"
+    ],
+    "canonical": "https://aethereal.top"
+  },
+  "robots_txt": {
+    "status": 200,
+    "paths_checked": [
+      "/",
+      "/blog/",
+      "/docs/",
+      "/pricing"
+    ],
+    "blocked_paths": {}
+  },
+  "crawler_fetch": {
+    "OAI-SearchBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "ChatGPT-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "GPTBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "PerplexityBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Perplexity-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "ClaudeBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Claude-User": {
+      "status": 200,
+      "challenged": false
+    },
+    "Googlebot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Bingbot": {
+      "status": 200,
+      "challenged": false
+    },
+    "Meta-ExternalAgent": {
+      "status": 200,
+      "challenged": false
+    },
+    "Amazonbot": {
+      "status": 200,
+      "challenged": false
+    },
+    "DuckAssistBot": {
+      "status": 200,
+      "challenged": false
+    },
+    "MistralAI-User": {
+      "status": 200,
+      "challenged": false
+    }
+  },
+  "crawler_fetch_caveat": "The CDN test sends each crawler's user agent from your own IP address. Cloudflare and other CDNs verify real bots by their IP addresses, so this can be wrong both ways: a CDN may block the fake bot while letting the real one in (common for Googlebot and Bingbot), or let the fake one in while blocking the real one. Confirm a block in the CDN's bot settings or server logs before fixing it.",
+  "llms_txt": {
+    "status": 200,
+    "present": true,
+    "lines": 36
+  },
+  "pricing_page": {
+    "url": "https://aethereal.top/pricing",
+    "status": 404,
+    "raw_html_text_chars": 0,
+    "prices_in_raw_html": []
+  },
+  "sitemap": {
+    "sitemaps_found": [
+      "https://aethereal.top/sitemap.xml"
+    ],
+    "fetch_errors": [],
+    "urls_counted": 4,
+    "urls_with_lastmod": 0,
+    "newest_lastmod": null,
+    "distinct_lastmod_dates": 0,
+    "note": ""
+  },
+  "subdomain_robots_txt": {},
+  "crawl": [
+    {
+      "url": "https://aethereal.top/",
+      "status": 200,
+      "text_chars": 4501,
+      "canonical": "https://aethereal.top",
+      "noindex": false
+    },
+    {
+      "url": "https://aethereal.top/pricing",
+      "status": 404,
+      "text_chars": 0,
+      "canonical": null,
+      "noindex": false
+    },
+    {
+      "url": "https://aethereal.top/blog",
+      "status": 200,
+      "text_chars": 2087,
+      "canonical": "https://aethereal.top/blog",
+      "noindex": false
+    },
+    {
+      "url": "https://aethereal.top/products",
+      "status": 200,
+      "text_chars": 808,
+      "canonical": "https://aethereal.top/products",
+      "noindex": false
+    },
+    {
+      "url": "https://aethereal.top/about",
+      "status": 200,
+      "text_chars": 1334,
+      "canonical": "https://aethereal.top/about",
+      "noindex": false
+    }
+  ],
+  "problems": [
+    "/pricing returned 404. If pricing lives elsewhere, rerun with --pricing <path>.",
+    "Sitemap has no last-modified dates.",
+    "https://aethereal.top/pricing returned 404."
+  ],
+  "could_not_fetch": []
+}

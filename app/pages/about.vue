@@ -6,7 +6,7 @@
 				<header class="flex flex-col gap-4">
 					<h1 class="text-4xl md:text-6xl font-black">About Aethereal</h1>
 					<p class="text-lg md:text-xl opacity-70 leading-relaxed">
-						Aethereal (æthereal) is a technology organization based in Indonesia, founded in 2023. We work across artificial intelligence, data science, blockchain, and fintech, and we build open-source developer tools that anyone can use.
+						Aethereal (æthereal, aethereal.top) is a technology organization based in Indonesia, founded in 2023. We work across artificial intelligence, data science, blockchain, and fintech, and we build free open-source developer and security tools that anyone can use (not affiliated with Ethereal DEX or Wireshark).
 					</p>
 				</header>
 
